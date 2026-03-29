@@ -73,27 +73,27 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-vector/flat-design-american-footbal-field_23-2148807633.jpg",
+          imageSrc: "http://img.b2bpic.net/free-vector/flat-design-american-footbal-field_23-2148807633.jpg?_wi=1",
           imageAlt: "Futbol Sahası",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-vector/flat-design-american-footbal-field_23-2148807633.jpg",
+          imageSrc: "http://img.b2bpic.net/free-vector/flat-design-american-footbal-field_23-2148807633.jpg?_wi=2",
           imageAlt: "Eğitim",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-vector/flat-design-american-footbal-field_23-2148807633.jpg",
+          imageSrc: "http://img.b2bpic.net/free-vector/flat-design-american-footbal-field_23-2148807633.jpg?_wi=3",
           imageAlt: "Antrenman",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-vector/flat-design-american-footbal-field_23-2148807633.jpg",
+          imageSrc: "http://img.b2bpic.net/free-vector/flat-design-american-footbal-field_23-2148807633.jpg?_wi=4",
           imageAlt: "Maç",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-vector/flat-design-american-footbal-field_23-2148807633.jpg",
+          imageSrc: "http://img.b2bpic.net/free-vector/flat-design-american-footbal-field_23-2148807633.jpg?_wi=5",
           imageAlt: "Genç Takım",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-vector/flat-design-american-footbal-field_23-2148807633.jpg",
+          imageSrc: "http://img.b2bpic.net/free-vector/flat-design-american-footbal-field_23-2148807633.jpg?_wi=6",
           imageAlt: "Futbol Keyfi",
         },
       ]}
@@ -150,7 +150,7 @@ export default function LandingPage() {
         {
           id: "t1",
           name: "Ahmet Yılmaz",
-          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-carrying-kid_23-2149235703.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-carrying-kid_23-2149235703.jpg?_wi=1",
         },
         {
           id: "t2",
@@ -170,7 +170,7 @@ export default function LandingPage() {
         {
           id: "t5",
           name: "Emre Güneş",
-          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-carrying-kid_23-2149235703.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-carrying-kid_23-2149235703.jpg?_wi=2",
         },
       ]}
       cardTitle="Velilerimiz ve Sporcularımız Ne Diyor?"
